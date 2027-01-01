@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-10-29",
+  "version": "2027-01-01",
   "sources": {
     "ULXD": {
       "title": "Shure ULX-D Wireless Systems Compatibility Frequency Bands Supplement",
@@ -5175,7 +5175,7 @@
       "stepKhz": null,
       "segments": null,
       "source": "SAMSON_CONCERT_88X",
-      "note": "EU band; license may be needed (Samson). 100 channels across 25 MHz."
+      "note": "EU band; license may be needed (Samson). 100 channels."
     },
     {
       "brand": "Samson",
@@ -5199,7 +5199,7 @@
       "stepKhz": null,
       "segments": null,
       "source": "SAMSON_CONCERT_99",
-      "note": "80 channels (8 groups × 10). Channels 470.125–493.700 MHz."
+      "note": "80 channels (10 groups × 8). Channels 470.125–493.700 MHz."
     },
     {
       "brand": "Samson",
